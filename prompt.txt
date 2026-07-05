@@ -1,0 +1,22 @@
+            header
+
+            I want to create a navigation bar for my Nigerian food website called MamaPutOnline. The navigation bar should remain at the top of the page when people scroll. Use dark red and dark blue colors because I want the website to look nice and professional. Put the MamaPutOnline logo on the left side with a simple food icon and the business name. In the center, add menu links such as Products, Services, Customer Service, and Contact Us. On the right side, add a search box with a search icon and the placeholder text "Search soups, rice, snacks...". When users move their mouse over the menu links, there should be a simple hover effect and a small underline animation. Make the navigation bar responsive so it looks good on desktop, tablet, and mobile screens. On mobile devices, the menu links should be hidden inside a hamburger menu. Add smooth transitions to make the navigation look modern and user-friendly. The design should give the feeling of Nigerian food, convenience, and good customer service. Also include HTML comments to explain the logo section, menu links section, and search section.
+
+
+            herooooooo
+
+Create a hero section for my Nigerian food website called MamaPutOnline. The hero section should take full width and about 30% of the page height. Split it into two equal columns. On the left side, show a large high-quality image of steaming Nigerian Egusi soup with pounded yam that looks very realistic, appetizing, and professionally photographed with rich colors and visible steam. On the right side, add a bold headline that says "Don't Miss Nigeria's Tastiest Homemade Meals Delivered Fresh To Your Doorstep" and a smaller subheadline that says "Order delicious soups, rice dishes, traditional delicacies and snacks prepared daily by expert local chefs." Below the text, add two call-to-action buttons labeled "Order Now" and "View Menu" with rounded corners, golden color accents, and hover effects that make them slightly lift or change color when hovered. The background of the hero section should be warm cream with soft food-themed patterns to make it feel friendly and inviting. The overall goal is to make users want to order immediately, show freshness and authenticity, and make the website feel like a real Nigerian food delivery service.
+
+     card section
+
+    Create the main section for my Nigerian food website called MamaPutOnline. The section should be below the hero section and have two parts: a left side panel and a main product area on the right.
+
+On the left side, add a vertical side panel with links that help users navigate to different food categories like Soups, Rice Meals, Snacks, Swallow, and Specials. The side panel should stay fixed or visible while users scroll. Make it simple, clean, and easy to click.
+
+On the right side, create the product area where food items will be displayed. Arrange the products in rows, with at least 3 rows and each row containing at least 4 product cards. Each product card should show the food image, product name (like Egusi Soup, Jollof Rice, Fried Rice, etc.), price in Naira, quantity or portion size, and a small discount label if available.
+
+Make the product cards look modern with soft shadows, rounded corners, and hover effects that slightly lift the card.
+
+The layout should be responsive so that on smaller screens, the side panel moves to the top or collapses into a menu, and the product cards stack nicely.
+
+The overall design should look like a real Nigerian online food ordering store that is easy to browse and encourages users to order food quickly.

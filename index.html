@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/output.css">
+    <title>mamaputt</title>
+</head>
+<body>
+    <!-- Navigation Bar -->
+<nav class="sticky top-0 z-50 bg-[#1D3557] shadow-lg">
+    
+    <div class="container mx-auto px-6 py-4 flex items-center justify-between">
+
+        <!-- Logo Section -->
+        <div class="flex items-center gap-3">
+            <div class="w-12 h-12 bg-[#8B0000] rounded-full flex items-center justify-center text-white text-2xl">
+                🍲
+            </div>
+            <h1 class="text-white text-2xl font-bold">
+                MamaPutOnline
+            </h1>
+        </div>
+
+        <!-- Navigation Links -->
+        <ul class="hidden md:flex gap-8 text-white font-medium">
+            <li>
+                <a href="#products"
+                   class="hover:text-yellow-300 transition duration-300 border-b-2 border-transparent hover:border-yellow-300 pb-1">
+                    Products
+                </a>
+            </li>
+
+            <li>
+                <a href="#services"
+                   class="hover:text-yellow-300 transition duration-300 border-b-2 border-transparent hover:border-yellow-300 pb-1">
+                    Services
+                </a>
+            </li>
+
+            <li>
+                <a href="#customer-service"
+                   class="hover:text-yellow-300 transition duration-300 border-b-2 border-transparent hover:border-yellow-300 pb-1">
+                    Customer Service
+                </a>
+            </li>
+
+            <li>
+                <a href="#contact"
+                   class="hover:text-yellow-300 transition duration-300 border-b-2 border-transparent hover:border-yellow-300 pb-1">
+                    Contact Us
+                </a>
+            </li>
+        </ul>
+
+        <!-- Search Section -->
+        <div class="hidden lg:flex items-center bg-white rounded-full px-4 py-2">
+            <span class="text-gray-500 mr-2">🔍</span>
+
+            <input
+                type="text"
+                placeholder="Search soups, rice, snacks..."
+                class="outline-none text-sm w-56"
+            >
+        </div>
+
+        <!-- Hamburger Menu -->
+        <button class="md:hidden text-white text-3xl">
+            ☰
+        </button>
+
+    </div>
+
+</nav>
+
+<!-- HERO SECTION -->
+<section class="w-full md:h-[60vh] bg-[#FFF5E6] flex items-center">
+
+    <div class="container mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-10">
+
+        <!-- LEFT SIDE: IMAGE -->
+        <div class="w-full md:w-1/2">
+            <img 
+                src="IMAGES/tray.jfif"
+                alt="Egusi Soup with Pounded Yam"
+                class="w-full h-full object-cover rounded-xl shadow-lg"
+            >
+        </div>
+
+        <!-- RIGHT SIDE: TEXT CONTENT -->
+        <div class="w-full md:w-1/2 text-center md:text-left">
+
+            <!-- HEADLINE -->
+            <h1 class="text-2xl md:text-4xl font-extrabold text-[#1D3557] leading-tight">
+                Don't Miss Nigeria's Tastiest Homemade Meals Delivered Fresh To Your Doorstep
+            </h1>
+
+            <!-- SUBHEADLINE -->
+            <p class="mt-4 text-gray-700 text-sm md:text-base">
+                Order delicious soups, rice dishes, traditional delicacies and snacks prepared daily by expert local chefs.
+            </p>
+
+            <!-- CTA BUTTONS -->
+            <div class="mt-6 flex flex-col md:flex-row gap-4 justify-center md:justify-start">
+
+                <button class="bg-yellow-500 text-white px-6 py-3 rounded-full shadow-md hover:bg-yellow-600 hover:scale-105 transition duration-300">
+                    Order Now
+                </button>
+
+                <button class="border-2 border-yellow-500 text-yellow-600 px-6 py-3 rounded-full hover:bg-yellow-500 hover:text-white hover:scale-105 transition duration-300">
+                    View Menu
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- MAIN SECTION -->
+<section class="w-full flex bg-gray-50 py-10">
+
+    <!-- SIDE PANEL -->
+    <aside class="w-1/5 bg-[#1D3557] text-white p-6 sticky top-0 h-screen hidden md:block">
+
+        <!-- Sidebar Title -->
+        <h2 class="text-xl font-bold mb-6 border-b border-white pb-2">
+            Food Categories
+        </h2>
+
+        <!-- Sidebar Links -->
+        <ul class="space-y-4">
+            <li><a href="#soups" class="hover:text-yellow-300 transition">Soups</a></li>
+            <li><a href="#rice" class="hover:text-yellow-300 transition">Rice Meals</a></li>
+            <li><a href="#snacks" class="hover:text-yellow-300 transition">Snacks</a></li>
+            <li><a href="#swallow" class="hover:text-yellow-300 transition">Swallow</a></li>
+            <li><a href="#specials" class="hover:text-yellow-300 transition">Specials</a></li>
+        </ul>
+
+    </aside>
+
+    <!-- PRODUCT AREA -->
+    <main class="w-full md:w-4/5 px-6">
+
+        <!-- ROW 1 -->
+        <h2 class="text-2xl font-bold text-[#1D3557] mb-4">Popular Meals</h2>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-10">
+
+            <!-- PRODUCT CARD -->
+            <div class="bg-white rounded-xl shadow-md overflow-hidden hover:scale-105 transition">
+                <img src="IMAGES/EGUSI2.jfif" class="w-full h-40 object-cover">
+                <div class="p-4">
+                    <h3 class="font-bold">Egusi Soup</h3>
+                    <p class="text-sm text-gray-600">1 Plate</p>
+                    <p class="text-[#8B0000] font-bold">₦3,500</p>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-md overflow-hidden hover:scale-105 transition">
+                <img src="IMAGES/JOLLOF.jfif" class="w-full h-40 object-cover">
+                <div class="p-4">
+                    <h3 class="font-bold">Jollof Rice</h3>
+                    <p class="text-sm text-gray-600">1 Plate</p>
+                    <p class="text-[#8B0000] font-bold">₦2,500</p>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-md overflow-hidden hover:scale-105 transition">
+                <img src="IMAGES/FRIED.jfif" class="w-full h-40 object-cover">
+                <div class="p-4">
+                    <h3 class="font-bold">Fried Rice</h3>
+                    <p class="text-sm text-gray-600">1 Plate</p>
+                    <p class="text-[#8B0000] font-bold">₦2,800</p>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-md overflow-hidden hover:scale-105 transition">
+                <img src="IMAGES/OKRO.jfif" class="w-full h-40 object-cover">
+                <div class="p-4">
+                    <h3 class="font-bold">Okro Soup</h3>
+                    <p class="text-sm text-gray-600">1 Plate</p>
+                    <p class="text-[#8B0000] font-bold">₦3,000</p>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- ROW 2 -->
+        <h2 class="text-2xl font-bold text-[#1D3557] mb-4">Local Delicacies</h2>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-10">
+
+            <div class="bg-white rounded-xl shadow-md overflow-hidden hover:scale-105 transition">
+                <img src="IMAGES/NKWOBI.jfif" class="w-full h-40 object-cover">
+                <div class="p-4">
+                    <h3 class="font-bold">Nkwobi</h3>
+                    <p class="text-sm text-gray-600">Small Bowl</p>
+                    <p class="text-[#8B0000] font-bold">₦4,500</p>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-md overflow-hidden hover:scale-105 transition">
+                <img src="IMAGES/ABACHA.jfif" class="w-full h-40 object-cover">
+                <div class="p-4">
+                    <h3 class="font-bold">Abacha</h3>
+                    <p class="text-sm text-gray-600">1 Wrap</p>
+                    <p class="text-[#8B0000] font-bold">₦3,800</p>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-md overflow-hidden hover:scale-105 transition">
+                <img src="IMAGES/ACHICHA.jfif" class="w-full h-40 object-cover">
+                <div class="p-4">
+                    <h3 class="font-bold">Achicha</h3>
+                    <p class="text-sm text-gray-600">2 Pieces</p>
+                    <p class="text-[#8B0000] font-bold">₦2,000</p>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-md overflow-hidden hover:scale-105 transition">
+                <img src="IMAGES/yam.jfif" class="w-full h-40 object-cover">
+                <div class="p-4">
+                    <h3 class="font-bold">Yam</h3>
+                    <p class="text-sm text-gray-600">Portion</p>
+                    <p class="text-[#8B0000] font-bold">₦1,200</p>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- ROW 3 -->
+        <h2 class="text-2xl font-bold text-[#1D3557] mb-4">Snacks & Extras</h2>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+
+            <div class="bg-white rounded-xl shadow-md overflow-hidden hover:scale-105 transition">
+                <img src="IMAGES/roasted chicken.jfif" class="w-full h-40 object-cover">
+                <div class="p-4">
+                    <h3 class="font-bold">Roasted Chicken</h3>
+                    <p class="text-sm text-gray-600">Small Bowl</p>
+                    <p class="text-[#8B0000] font-bold">₦1,500</p>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-md overflow-hidden hover:scale-105 transition">
+                <img src="IMAGES/kpomo.jfif" class="w-full h-40 object-cover">
+                <div class="p-4">
+                    <h3 class="font-bold">Kpomo</h3>
+                    <p class="text-sm text-gray-600">Portion</p>
+                    <p class="text-[#8B0000] font-bold">₦1,000</p>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-md overflow-hidden hover:scale-105 transition">
+                <img src="IMAGES/fried meat.jfif" class="w-full h-40 object-cover">
+                <div class="p-4">
+                    <h3 class="font-bold">Fried Beef</h3>
+                    <p class="text-sm text-gray-600">1 Plate</p>
+                    <p class="text-[#8B0000] font-bold">₦1,800</p>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-md overflow-hidden hover:scale-105 transition">
+                <img src="IMAGES/amala.jfif" class="w-full h-40 object-cover">
+                <div class="p-4">
+                    <h3 class="font-bold">Amala</h3>
+                    <p class="text-sm text-gray-600">1 Plate</p>
+                    <p class="text-[#8B0000] font-bold">₦2,200</p>
+                </div>
+            </div>
+
+        </div>
+
+    </main>
+
+</section>
+
+<!-- STICKY FOOTER -->
+<footer class="fixed bottom-0 left-0 w-full bg-[#1D3557] text-white shadow-lg z-50">
+
+    <div class="container mx-auto px-6 py-3 flex flex-col md:flex-row items-center justify-between gap-3">
+
+        <!-- Brand Text -->
+        <p class="text-sm">
+            © 2026 MamaPutOnline | Fresh Nigerian Meals Delivered Daily
+        </p>
+
+        <!-- Social Media Links -->
+        <div class="flex gap-5 text-sm">
+
+            <a href="https://facebook.com" target="_blank" class="hover:text-yellow-300 transition">
+                Facebook
+            </a>
+
+            <a href="https://instagram.com" target="_blank" class="hover:text-yellow-300 transition">
+                Instagram
+            </a>
+
+            <a href="https://x.com" target="_blank" class="hover:text-yellow-300 transition">
+                X (Twitter)
+            </a>
+
+            <a href="https://tiktok.com" target="_blank" class="hover:text-yellow-300 transition">
+                TikTok
+            </a>
+
+        </div>
+
+    </div>
+
+</footer>
+
+</body>
+</html>
